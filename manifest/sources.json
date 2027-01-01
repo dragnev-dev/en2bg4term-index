@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2026-12-31T01:21:05+00:00",
-  "release_tag": "index-20261231",
-  "index_sha256": "e2315e836705150af59b71531971a57b8ce5e238533c2b45547b25597371ad3a",
+  "built_at": "2027-01-01T01:42:00+00:00",
+  "release_tag": "index-20270101",
+  "index_sha256": "fa41e25eb16ea5a62de67da9d875a7e655c5140db24990f776e201b6de6c5124",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-11-23+ef3c8182bbbc",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2026-12-31T01:20:39+00:00",
+      "checked_at": "2027-01-01T01:41:32+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -141,12 +141,12 @@
       "outcome": "not_due"
     },
     "rfc_editor": {
-      "snapshot_version": "RFC10107+5e4a2ec798cb",
-      "fetched_at": "2026-12-31T01:20:34+00:00",
-      "raw_sha256": "5e4a2ec798cb2672c368c912a6de03d5398c279e273bb044d39f2cc7c8f36603",
-      "row_count": 9887,
+      "snapshot_version": "RFC10107+d62ee0eb3a0c",
+      "fetched_at": "2027-01-01T01:41:29+00:00",
+      "raw_sha256": "d62ee0eb3a0c11442ab45f6ca291ed3c786defe0b7b9e8fb42e7edf3924b5626",
+      "row_count": 9888,
       "license": "open",
-      "checked_at": "2026-12-31T01:20:33+00:00",
+      "checked_at": "2027-01-01T01:41:28+00:00",
       "outcome": "built"
     },
     "unicode_glossary": {
@@ -164,8 +164,8 @@
       "raw_sha256": "1393b8690bb970cf0b8c4ac00f42ab281cff638244b4e3c2a8e750a5b4266455",
       "row_count": 8429,
       "license": "cc_by",
-      "checked_at": "2026-12-31T01:20:34+00:00",
-      "outcome": "built"
+      "checked_at": "2027-01-01T01:41:33+00:00",
+      "outcome": "unchanged"
     },
     "wiktionary": {
       "snapshot_version": "f92306f8f6ce",
